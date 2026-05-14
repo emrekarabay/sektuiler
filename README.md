@@ -1,2 +1,0 @@
-# sektuiler
-sektuiler
